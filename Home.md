@@ -1,3 +1,3 @@
-### Welcome to the Cakerawala Wiki! 
+### Welcome to Cakerawala Wiki
 
 Here you can find everything related to the community.
